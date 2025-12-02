@@ -1,9 +1,9 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.22 (TeX Live 2022/dev/Debian) (preloaded format=pdflatex 2025.11.12)  26 NOV 2025 14:27
+This is pdfTeX, Version 3.141592653-2.6-1.40.22 (TeX Live 2022/dev/Debian) (preloaded format=pdflatex 2025.11.12)  28 NOV 2025 11:47
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
-**curriculum.tex
-(./curriculum.tex
+**olvidocv.tex
+(./olvidocv.tex
 LaTeX2e <2021-11-15> patch level 1
 L3 programming layer <2022-01-21>
 (/usr/share/texlive/texmf-dist/tex/latex/base/article.cls
@@ -285,8 +285,8 @@ File: l3backend-pdftex.def 2022-01-12 L3 backend support: PDF output (pdfTeX)
 \l__color_backend_stack_int=\count277
 \l__pdf_internal_box=\box53
 )
-(./curriculum.aux)
-\openout1 = `curriculum.aux'.
+(./olvidocv.aux)
+\openout1 = `olvidocv.aux'.
 
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 17.
 LaTeX Font Info:    ... okay on input line 17.
@@ -307,8 +307,7 @@ LaTeX Font Info:    ... okay on input line 17.
 LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 17.
 LaTeX Font Info:    ... okay on input line 17.
 Package hyperref Info: Link coloring OFF on input line 17.
-
-(/usr/share/texlive/texmf-dist/tex/latex/hyperref/nameref.sty
+ (/usr/share/texlive/texmf-dist/tex/latex/hyperref/nameref.sty
 Package: nameref 2021-04-02 v2.47 Cross-referencing by name of section
 
 (/usr/share/texlive/texmf-dist/tex/latex/refcount/refcount.sty
@@ -323,9 +322,9 @@ LaTeX Info: Redefining \ref on input line 17.
 LaTeX Info: Redefining \pageref on input line 17.
 LaTeX Info: Redefining \nameref on input line 17.
 
-(./curriculum.out) (./curriculum.out)
+(./olvidocv.out) (./olvidocv.out)
 \@outlinefile=\write3
-\openout3 = `curriculum.out'.
+\openout3 = `olvidocv.out'.
 
 
 *geometry* driver: auto-detecting
@@ -439,23 +438,23 @@ Underfull \hbox (badness 10000) in paragraph at lines 96--97
 
 [1
 
-{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}] (./curriculum.aux)
-Package rerunfilecheck Info: File `curriculum.out' has not changed.
+{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}] (./olvidocv.aux)
+Package rerunfilecheck Info: File `olvidocv.out' has not changed.
 (rerunfilecheck)             Checksum: D41D8CD98F00B204E9800998ECF8427E;0.
  ) 
 Here is how much of TeX's memory you used:
- 10880 strings out of 480204
- 175853 string characters out of 5895009
- 515335 words of memory out of 5000000
+ 10878 strings out of 480204
+ 175797 string characters out of 5895009
+ 515325 words of memory out of 5000000
  28648 multiletter control sequences out of 15000+600000
- 515944 words of font info for 87 fonts, out of 8000000 for 9000
+ 515861 words of font info for 86 fonts, out of 8000000 for 9000
  36 hyphenation exceptions out of 8191
- 60i,6n,63p,1007b,329s stack positions out of 5000i,500n,10000p,200000b,80000s
+ 60i,6n,63p,1005b,329s stack positions out of 5000i,500n,10000p,200000b,80000s
 {/usr/share/texmf/fonts/enc/dvips/lm/lm-ts1.enc}{/usr/share/texmf/fonts/enc/d
 vips/lm/lm-ec.enc}</usr/share/texmf/fonts/type1/public/lm/lmbx10.pfb></usr/shar
 e/texmf/fonts/type1/public/lm/lmbx12.pfb></usr/share/texmf/fonts/type1/public/l
 m/lmr10.pfb>
-Output written on curriculum.pdf (1 page, 94115 bytes).
+Output written on olvidocv.pdf (1 page, 94486 bytes).
 PDF statistics:
  33 PDF objects out of 1000 (max. 8388607)
  22 compressed objects within 1 object stream
